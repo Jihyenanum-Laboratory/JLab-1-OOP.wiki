@@ -1,7 +1,9 @@
 # 3장 협력, 책임, 역할
 
 ## intro
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/87177577/202858334-5d4b46e1-25d2-473c-aa9a-916ae1d68880.png">
+
+<img align="center" width="400" alt="image" src="https://user-images.githubusercontent.com/87177577/202858334-5d4b46e1-25d2-473c-aa9a-916ae1d68880.png">
+
 ### 객체 지향의 본질
 ## 협력
 ### 협력이란?

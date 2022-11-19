@@ -2,4 +2,4 @@
 
 ### Study Note
 
-- [Week1]()
+- [Week1]() - 최정혜 @jeonghye-choi

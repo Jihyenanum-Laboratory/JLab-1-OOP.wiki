@@ -2,7 +2,9 @@
 
 ## intro
 
-<img align="center" width="400" alt="image" src="https://user-images.githubusercontent.com/87177577/202858334-5d4b46e1-25d2-473c-aa9a-916ae1d68880.png">
+<p align="center">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/87177577/202858334-5d4b46e1-25d2-473c-aa9a-916ae1d68880.png">
+</p>
 
 ### 객체 지향의 본질
 ## 협력

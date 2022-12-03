@@ -3,3 +3,5 @@
 ### Study Note
 
 - [Week1]() - 최정혜 @jeonghye-choi
+- [Week2]() - 손진영 @jinyoung
+- [Week3]() - 최주영
